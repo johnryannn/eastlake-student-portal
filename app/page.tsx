@@ -42,7 +42,6 @@ const courses = [
 export default function App() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-slate-100 font-sans text-slate-900">
-      <div className="bg-amber-100 px-4 py-2 text-center text-sm font-semibold text-amber-950">Fictional design prototype · Not proof of enrollment</div>
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
           <div className="flex items-center gap-4">
