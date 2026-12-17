@@ -20,7 +20,7 @@ const student = {
   address: "2502 N. Racine Avenue, Chicago, IL",
   academicQuarter: "Spring 2027",
   program: "Master of Music — Orchestral Studies",
-  school: "University of Rochester - Eastman School of Music",
+  school: "University of Rochester — Eastman School of Music",
   studentId: "ECM-2026-0427",
 };
 
