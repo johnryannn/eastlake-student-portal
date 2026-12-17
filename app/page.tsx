@@ -18,7 +18,7 @@ const student = {
   name: "John Ryan",
   age: 28,
   address: "2502 N. Racine Avenue, Chicago, IL",
-  academicQuarter: "Fall 2026",
+  academicQuarter: "Spring 2027",
   program: "Master of Music — Orchestral Studies",
   school: "Eastman School of Music",
   studentId: "ECM-2026-0427",
@@ -32,12 +32,6 @@ const courses = [
     color: "bg-violet-500",
   },
   {
-    code: "GRAD 514",
-    name: "Advanced Analytical Techniques",
-    schedule: "Tuesday & Thursday · 1:00–2:20 PM",
-    color: "bg-sky-500",
-  },
-  {
     code: "GRAD 532",
     name: "Research in Music History",
     schedule: "Friday · 9:00–11:40 AM",
@@ -48,6 +42,7 @@ const courses = [
 export default function App() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-slate-100 font-sans text-slate-900">
+      <div className="bg-amber-100 px-4 py-2 text-center text-sm font-semibold text-amber-950">Fictional design prototype · Not proof of enrollment</div>
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
           <div className="flex items-center gap-4">
@@ -113,9 +108,9 @@ export default function App() {
 
         <section aria-label="Student summary" className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            ["Current credits", "9", "of 12 this term"],
+            ["Current credits", "6", "of 12 this term"],
             ["Program progress", "62%", "21 of 34 credits"],
-            ["Academic standing", "Good", "Graduate program"],
+            ["Enrollment status", "Part-Time", "Graduate program"],
             ["Next class", "Mon 10 AM", "Orchestra seminar"],
           ].map(([label, value, detail]) => (
             <article key={label} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
@@ -164,7 +159,7 @@ export default function App() {
             <section className="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
               <div className="flex items-center justify-between border-b border-slate-200 px-6 py-5">
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-indigo-700 uppercase">Fall term</p>
+                  <p className="text-xs font-bold tracking-wider text-indigo-700 uppercase">Spring term</p>
                   <h2 className="mt-1 text-xl font-semibold">Weekly schedule</h2>
                 </div>
                 <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">Central Time</span>
@@ -172,17 +167,17 @@ export default function App() {
               <div className="grid grid-cols-5 divide-x divide-slate-200">
                 {[
                   ["Mon", "Orchestra", "10:00 AM"],
-                  ["Tue", "Analysis", "1:00 PM"],
+                  ["Tue", "", ""],
                   ["Wed", "Orchestra", "10:00 AM"],
-                  ["Thu", "Analysis", "1:00 PM"],
+                  ["Thu", "", ""],
                   ["Fri", "History", "9:00 AM"],
                 ].map(([day, title, time]) => (
                   <div key={day} className="min-h-36 p-3 sm:p-4">
                     <p className="text-xs font-bold text-slate-500 uppercase">{day}</p>
-                    <div className="mt-4 rounded-lg bg-indigo-50 p-2 ring-1 ring-indigo-100 sm:p-3">
+                    {title && <div className="mt-4 rounded-lg bg-indigo-50 p-2 ring-1 ring-indigo-100 sm:p-3">
                       <p className="text-xs font-semibold text-indigo-950 sm:text-sm">{title}</p>
                       <p className="mt-1 text-[0.65rem] text-indigo-600 sm:text-xs">{time}</p>
-                    </div>
+                    </div>}
                   </div>
                 ))}
               </div>
@@ -238,7 +233,7 @@ export default function App() {
                 Academic advising
               </p>
               <p className="mt-2 text-sm leading-6 text-slate-600">
-                Registration for the spring term opens November 16. Meet with
+                Registration for the spring term opens January 16. Meet with
                 your faculty advisor before submitting your course plan.
               </p>
               <button
@@ -256,9 +251,9 @@ export default function App() {
               </div>
               <div className="mt-5 space-y-5">
                 {[
-                  ["Sep 14", "Theory analysis portfolio", "Advanced Analytical Techniques"],
-                  ["Sep 18", "Orchestra coaching", "Virtual studio room 3"],
-                  ["Sep 25", "Research proposal due", "Research in Music History"],
+                  ["Jan 14", "Theory analysis portfolio", "Student portfolio"],
+                  ["Jan 18", "Orchestra coaching", "Virtual studio room 3"],
+                  ["Jan 25", "Research proposal due", "Research in Music History"],
                 ].map(([date, title, detail]) => (
                   <div key={title} className="flex gap-3">
                     <div className="h-fit min-w-14 rounded-lg bg-indigo-50 px-2 py-2 text-center text-xs font-bold text-indigo-700">{date}</div>
